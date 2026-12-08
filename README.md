@@ -150,7 +150,7 @@ loomsci_video assets-list
 
 `tech.quantum_computer` is the 2.5D showcase asset.
 
-SVG quality bar: `docs/SVG_QA.md`; motion bar: `docs/MOTION_SPEC.md`; asset backlog: `concepts/asset_backlog.yaml`.
+SVG quality bar: `docs/SVG_QA.md`; motion bar: `docs/MOTION_SPEC.md`; component library and growth: `docs/SVG_COMPONENT_LIBRARY.md`; asset backlog: `concepts/asset_backlog.yaml`.
 
 ## Design constraints
 

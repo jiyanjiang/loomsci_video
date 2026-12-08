@@ -69,6 +69,11 @@ assets:
     duration_s: 3.0
   - name: descend
     duration_s: 1.8
+  aliases_zh:
+  - 量子计算机
+  - 稀释制冷机
+  - 制冷机
+  - 量子芯片
   public_tier: core
   public_reason: Hero dilution refrigerator; Tier A 2.5D instrument.
 - asset_id: quantum.circuit
@@ -132,6 +137,10 @@ assets:
     duration_s: 2.0
   - name: assemble
     duration_s: 2.0
+  aliases_zh:
+  - 量子线路
+  - 量子电路
+  - 量子门
   public_tier: core
   public_reason: Standard wire/gate/CNOT/measurement circuit.
 - asset_id: tech.telescope
@@ -189,6 +198,9 @@ assets:
     duration_s: 2.0
   - name: focus
     duration_s: 2.0
+  aliases_zh:
+  - 望远镜
+  - 天文观测
   public_tier: core
   public_reason: Reusable astronomy instrument.
 - asset_id: tech.laser
@@ -256,6 +268,9 @@ assets:
     duration_s: 2.0
   - name: align
     duration_s: 2.0
+  aliases_zh:
+  - 激光
+  - 光学
   public_tier: core
   public_reason: Reusable PLD / optical bench instrument.
 - asset_id: phys.atom
@@ -283,6 +298,9 @@ assets:
     duration_s: 3.0
   - name: pulse
     duration_s: 1.0
+  aliases_zh:
+  - 原子
+  - 电子
   public_tier: core
   public_reason: General atomic structure and electron motion.
 - asset_id: phys.wave
@@ -346,6 +364,10 @@ assets:
     pivot:
     - 800
     - 600
+  aliases_zh:
+  - 波动
+  - 频谱
+  - 振荡
   public_tier: core
   public_reason: General measured curve / spectrum.
 - asset_id: phys.orbit
@@ -373,6 +395,10 @@ assets:
     duration_s: 4.0
   - name: pulse
     duration_s: 1.5
+  aliases_zh:
+  - 轨道
+  - 行星
+  - 恒星
   public_tier: core
   public_reason: Astronomy and orbital mechanics.
 - asset_id: phys.lattice
@@ -415,6 +441,10 @@ assets:
     duration_s: 2.0
   - name: rotate
     duration_s: 2.0
+  aliases_zh:
+  - 晶格
+  - 晶体
+  - 离子
   public_tier: core
   public_reason: NaCl-style ionic lattice.
 - asset_id: phys.molecule
@@ -467,6 +497,9 @@ assets:
     duration_s: 2.0
   - name: pulse
     duration_s: 2.0
+  aliases_zh:
+  - 分子结构
+  - 氨分子
   public_tier: core
   public_reason: NH3 pyramidal molecule.
 - asset_id: bio.dna
@@ -513,6 +546,10 @@ assets:
   - genome
   - base pair
   - genetics
+  aliases_zh:
+  - 双螺旋
+  - 基因
+  - 脱氧核糖核酸
   public_tier: core
   public_reason: DNA helix and base-pair mechanism.
 - asset_id: chem.reaction
@@ -557,6 +594,10 @@ assets:
   - product
   - catalysis
   - chemistry
+  aliases_zh:
+  - 化学反应
+  - 反应物
+  - 生成物
   public_tier: core
   public_reason: H2 + Cl2 -> 2 HCl reaction scheme.
 - asset_id: cs.graph
@@ -625,6 +666,10 @@ assets:
     duration_s: 2.0
   - name: route
     duration_s: 2.0
+  aliases_zh:
+  - 图论
+  - 网络图
+  - 最大割
   public_tier: core
   public_reason: General graph / ring / MaxCut structure.
 - asset_id: data.chart_frame
@@ -662,5 +707,10 @@ assets:
   - plot
   - frame
   - data
+  aliases_zh:
+  - 图表
+  - 坐标轴
+  - 横轴
+  - 纵轴
   public_tier: core
   public_reason: Empty chart frame for video-layer data binding.
