@@ -18,7 +18,7 @@ usages
 ```text
 asset_id, namespace, category, tier, status,
 view_box, sha256, license, author, caption,
-aliases, concept_tags
+aliases, aliases_zh, tags
 ```
 
 ## Status
@@ -28,6 +28,10 @@ draft -> validated -> approved -> deprecated
 ```
 
 Only `approved` assets may enter a public render.
+
+`aliases` and `aliases_zh` are the search vocabulary used by auto_science/Bob
+gap fill. Adding an approved asset with aliases makes it selectable without a
+code change. See `docs/SVG_COMPONENT_LIBRARY.md`.
 
 ## Seed assets for V1
 
