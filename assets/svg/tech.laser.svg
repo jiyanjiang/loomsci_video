@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200">
+  <defs>
+    <linearGradient id="table" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#31516a"/><stop offset="1" stop-color="#0a1622"/></linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff608c"/><stop offset="0.45" stop-color="#fff4b8"/><stop offset="1" stop-color="#56d6c7"/></linearGradient>
+    <linearGradient id="chamber" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d7f8ff"/><stop offset="0.5" stop-color="#477d96"/><stop offset="1" stop-color="#102c40"/></linearGradient>
+    <radialGradient id="plume"><stop offset="0" stop-color="#fff6c6" stop-opacity="0.95"/><stop offset="0.5" stop-color="#ffb22e" stop-opacity="0.6"/><stop offset="1" stop-color="#ff608c" stop-opacity="0"/></radialGradient>
+  </defs>
+  <!-- optical table -->
+  <g id="table" fill="url(#table)" stroke="#4c7995" stroke-width="5">
+    <rect x="170" y="840" width="1260" height="130" rx="16"/>
+    <path d="M260 970V1100M1340 970V1100" stroke="#4c7995" stroke-width="22"/>
+  </g>
+  <!-- pulsed laser source -->
+  <g id="laser" fill="#18364a" stroke="#7de9df" stroke-width="5">
+    <rect x="220" y="640" width="330" height="180" rx="24"/>
+    <rect x="260" y="675" width="110" height="110" rx="16" fill="#0f6d79"/>
+    <path d="M410 700H500M410 760H500" stroke="#ffb22e" stroke-width="10"/>
+  </g>
+  <!-- beam path to chamber -->
+  <g id="beam" fill="none" stroke="url(#beam)" stroke-width="12" stroke-linecap="round">
+    <path d="M550 730H780L950 520H1120"/>
+    <path d="M950 520L1110 700H1200" stroke-opacity="0.55"/>
+  </g>
+  <g id="mirrors" fill="#ccfff9" stroke="#ffb22e" stroke-width="6">
+    <circle cx="780" cy="730" r="28"/><circle cx="950" cy="520" r="26"/><circle cx="1110" cy="700" r="24"/>
+  </g>
+  <!-- PLD vacuum chamber -->
+  <g id="chamber">
+    <rect x="1110" y="340" width="300" height="380" rx="60" fill="url(#chamber)" stroke="#b9f6ff" stroke-width="5"/>
+    <ellipse cx="1260" cy="360" rx="150" ry="48" fill="#a9e9f5" opacity="0.55"/>
+    <ellipse cx="1260" cy="700" rx="150" ry="48" fill="#0a2637" opacity="0.65"/>
+    <circle cx="1260" cy="530" r="90" fill="#0a2536" stroke="#75d9e6" stroke-width="3"/>
+  </g>
+  <g id="target"><rect x="1200" y="585" width="120" height="26" rx="8" fill="#ffb22e" stroke="#fff0b5" stroke-width="3"/></g>
+  <g id="plume"><path d="M1260 585 C1200 530 1170 480 1260 445 C1350 480 1320 530 1260 585Z" fill="url(#plume)" opacity="0.9"/></g>
+  <g id="substrate"><rect x="1240" y="380" width="40" height="80" rx="8" fill="#79a9ff" stroke="#d7e7ff" stroke-width="3"/></g>
+</svg>

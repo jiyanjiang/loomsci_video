@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200">
+  <defs>
+    <radialGradient id="nitrogen" cx="35%" cy="28%" r="70%"><stop offset="0" stop-color="#e3ecff"/><stop offset="0.35" stop-color="#6c9cff"/><stop offset="1" stop-color="#142a72"/></radialGradient>
+    <radialGradient id="hydrogen" cx="35%" cy="28%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c8f7ff"/><stop offset="1" stop-color="#31809b"/></radialGradient>
+    <radialGradient id="lone" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#b9d4ff" stop-opacity="0.65"/><stop offset="0.55" stop-color="#7d8cff" stop-opacity="0.30"/><stop offset="1" stop-color="#7d8cff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <!-- three N-H bonds in a pyramidal projection -->
+  <g id="bonds" stroke="#8aa7c7" stroke-width="26" stroke-linecap="round">
+    <path d="M800 610L585 805M800 610L1015 805M800 610L800 940"/>
+  </g>
+  <g id="hydrogens" fill="url(#hydrogen)" stroke="#e5ffff" stroke-width="4">
+    <circle cx="585" cy="805" r="66"/><circle cx="1015" cy="805" r="66"/><circle cx="800" cy="940" r="62"/>
+  </g>
+  <g id="nucleus" fill="url(#nitrogen)" stroke="#dce8ff" stroke-width="5">
+    <circle cx="800" cy="610" r="118"/>
+    <circle cx="765" cy="570" r="30" fill="#ffffff" opacity="0.25"/>
+  </g>
+  <!-- lone pair lobe above the nitrogen: tetrahedral cue -->
+  <g id="lone_pair" fill="url(#lone)" opacity="0.9">
+    <ellipse cx="800" cy="420" rx="100" ry="150"/>
+    <path d="M760 500C740 430 750 365 800 325C850 365 860 430 840 500Z" fill="#8ea6ff" opacity="0.35"/>
+    <circle cx="785" cy="405" r="7" fill="#eaf3ff" opacity="0.9"/>
+    <circle cx="818" cy="390" r="7" fill="#eaf3ff" opacity="0.9"/>
+  </g>
+  <!-- subtle orbital guides -->
+  <g id="orbit" fill="none" stroke="#8ea6ff" stroke-width="3" opacity="0.35">
+    <ellipse cx="800" cy="610" rx="210" ry="80" transform="rotate(24 800 610)"/>
+    <ellipse cx="800" cy="610" rx="210" ry="80" transform="rotate(-24 800 610)"/>
+  </g>
+</svg>

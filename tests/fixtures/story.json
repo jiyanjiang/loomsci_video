@@ -1,0 +1,97 @@
+{
+  "title": "A Synthetic Magnetic Anomaly",
+  "subtitle": "Why magnetic order survives heat",
+  "thesis": "Geometry stabilizes order.",
+  "lang": "en",
+  "hook": {
+    "expected": "Heat destroys magnetic order",
+    "observed": "Order survives 551 kelvin",
+    "question": "What stabilizes it?"
+  },
+  "shots": [
+    {
+      "id": "hook",
+      "narration": "Most magnets lose their order when heated, but this one keeps a stable magnetic state at 551 kelvin.",
+      "direction": "Show a scientific object with three visible beats.",
+      "claim": "Most magnets lose their order when heated, but this one keeps a stable magnetic state at 551 kelvin.",
+      "assets": [
+        "phys.atom"
+      ],
+      "beats": [
+        "start",
+        "transition",
+        "reveal"
+      ]
+    },
+    {
+      "id": "stakes",
+      "narration": "That temperature is far above room temperature and it makes the material unusual among magnetic compounds.",
+      "direction": "Show a scientific object with three visible beats.",
+      "claim": "That temperature is far above room temperature and it makes the material unusual among magnetic compounds.",
+      "assets": [
+        "phys.atom"
+      ],
+      "beats": [
+        "start",
+        "transition",
+        "reveal"
+      ]
+    },
+    {
+      "id": "evidence",
+      "narration": "The lattice geometry frustrates magnetism and creates a stable state that survives the thermal motion.",
+      "direction": "Show a scientific object with three visible beats.",
+      "claim": "The lattice geometry frustrates magnetism and creates a stable state that survives the thermal motion.",
+      "assets": [
+        "phys.atom"
+      ],
+      "beats": [
+        "start",
+        "transition",
+        "reveal"
+      ]
+    },
+    {
+      "id": "mechanism",
+      "narration": "Neutrons reveal a Y-shaped dispersion with two small gaps below ten milli-electron-volts in the data.",
+      "direction": "Show a scientific object with three visible beats.",
+      "claim": "Neutrons reveal a Y-shaped dispersion with two small gaps below ten milli-electron-volts in the data.",
+      "assets": [
+        "phys.atom"
+      ],
+      "beats": [
+        "start",
+        "transition",
+        "reveal"
+      ]
+    },
+    {
+      "id": "boundary",
+      "narration": "The team proposes spin chirality as the mechanism behind the extra Hall signal in this material.",
+      "direction": "Show a scientific object with three visible beats.",
+      "claim": "The team proposes spin chirality as the mechanism behind the extra Hall signal in this material.",
+      "assets": [
+        "phys.atom"
+      ],
+      "beats": [
+        "start",
+        "transition",
+        "reveal"
+      ]
+    },
+    {
+      "id": "payoff",
+      "narration": "The result links geometry to transport and points to a broader design principle for future experiments.",
+      "direction": "Show a scientific object with three visible beats.",
+      "claim": "The result links geometry to transport and points to a broader design principle for future experiments.",
+      "assets": [
+        "phys.atom"
+      ],
+      "beats": [
+        "start",
+        "transition",
+        "reveal"
+      ]
+    }
+  ]
+}

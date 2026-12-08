@@ -1,0 +1,12 @@
+{
+  "source_id": "arXiv:0000.00000",
+  "source_type": "arxiv",
+  "arxiv_id": "0000.00000",
+  "url": "https://arxiv.org/abs/0000.00000",
+  "title": "A Synthetic Magnetic Anomaly",
+  "abstract": "Most magnets lose order when heated, but this one keeps a stable magnetic state at 551 kelvin. The lattice geometry frustrates magnetism and creates a stable state that survives thermal motion. Neutrons reveal a Y-shaped dispersion with two small gaps below ten milli-electron-volts. The team proposes spin chirality as the mechanism behind the extra Hall signal. The result links geometry to transport and points to a broader design principle. The boundary is one material family, so the next step is a wider survey.",
+  "categories": [
+    "cond-mat"
+  ],
+  "primary_category": "cond-mat"
+}

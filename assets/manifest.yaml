@@ -1,0 +1,666 @@
+version: 1
+assets:
+- asset_id: tech.quantum_computer
+  namespace: tech
+  category: instrument
+  tier: A
+  status: approved
+  file: svg/tech.quantum_computer.svg
+  view_box: 0 0 1600 1200
+  license: CC0-1.0
+  author: LoomSci
+  caption: 2.5D dilution refrigerator / quantum computer
+  aliases:
+  - quantum computer
+  - qubit
+  - cryostat
+  - dilution refrigerator
+  - quantum processor
+  tags:
+  - quantum
+  - instrument
+  - cryostat
+  - chip
+  - 2.5d
+  parts:
+  - id: cryostat_top
+    role: top
+    pivot:
+    - 800
+    - 250
+  - id: plate_1
+    role: plate
+    pivot:
+    - 800
+    - 390
+  - id: plate_2
+    role: plate
+    pivot:
+    - 800
+    - 530
+  - id: plate_3
+    role: plate
+    pivot:
+    - 800
+    - 670
+  - id: chip
+    role: processor
+    pivot:
+    - 800
+    - 835
+  - id: wiring
+    role: connector
+    pivot:
+    - 800
+    - 600
+  - id: shield
+    role: enclosure
+    pivot:
+    - 800
+    - 580
+  actions:
+  - name: assemble
+    duration_s: 2.4
+  - name: cool
+    duration_s: 2.0
+  - name: pulse
+    duration_s: 1.2
+  - name: rotate
+    duration_s: 3.0
+  - name: descend
+    duration_s: 1.8
+  public_tier: core
+  public_reason: Hero dilution refrigerator; Tier A 2.5D instrument.
+- asset_id: quantum.circuit
+  namespace: quantum
+  category: method
+  tier: A
+  status: approved
+  file: svg/quantum.circuit.svg
+  view_box: 0 0 1600 1200
+  license: CC0-1.0
+  author: LoomSci
+  caption: Standard quantum circuit with gates and measurement
+  aliases:
+  - quantum circuit
+  - qubit
+  - gate
+  - error correction
+  - quantum algorithm
+  tags:
+  - quantum
+  - circuit
+  - method
+  parts:
+  - id: wires
+    role: wire
+    pivot:
+    - 800
+    - 600
+  - id: signal
+    role: signal
+    pivot:
+    - 800
+    - 600
+  - id: gate_0
+    role: gate
+    pivot:
+    - 800
+    - 600
+  - id: gate_1
+    role: gate
+    pivot:
+    - 800
+    - 600
+  - id: gate_2
+    role: gate
+    pivot:
+    - 800
+    - 600
+  - id: gate_3
+    role: gate
+    pivot:
+    - 800
+    - 600
+  - id: gate_4
+    role: gate
+    pivot:
+    - 800
+    - 600
+  actions:
+  - name: pulse
+    duration_s: 2.0
+  - name: assemble
+    duration_s: 2.0
+  public_tier: core
+  public_reason: Standard wire/gate/CNOT/measurement circuit.
+- asset_id: tech.telescope
+  namespace: tech
+  category: instrument
+  tier: A
+  status: approved
+  file: svg/tech.telescope.svg
+  view_box: 0 0 1600 1200
+  license: CC0-1.0
+  author: LoomSci
+  caption: Refractor telescope on a tripod
+  aliases:
+  - telescope
+  - observation
+  - astronomy
+  - optics
+  tags:
+  - instrument
+  - astronomy
+  - observation
+  parts:
+  - id: tripod
+    role: tripod
+    pivot:
+    - 800
+    - 600
+  - id: mount
+    role: mount
+    pivot:
+    - 800
+    - 600
+  - id: tube
+    role: tube
+    pivot:
+    - 800
+    - 600
+  - id: objective
+    role: objective
+    pivot:
+    - 800
+    - 600
+  - id: focuser
+    role: focuser
+    pivot:
+    - 800
+    - 600
+  - id: finder
+    role: finder
+    pivot:
+    - 800
+    - 600
+  actions:
+  - name: rotate
+    duration_s: 2.0
+  - name: focus
+    duration_s: 2.0
+  public_tier: core
+  public_reason: Reusable astronomy instrument.
+- asset_id: tech.laser
+  namespace: tech
+  category: instrument
+  tier: A
+  status: approved
+  file: svg/tech.laser.svg
+  view_box: 0 0 1600 1200
+  license: CC0-1.0
+  author: LoomSci
+  caption: PLD pulsed-laser deposition bench with vacuum chamber
+  aliases:
+  - laser
+  - optical
+  - spectroscopy
+  - beam
+  tags:
+  - instrument
+  - optics
+  - laser
+  parts:
+  - id: table
+    role: table
+    pivot:
+    - 800
+    - 600
+  - id: laser
+    role: laser
+    pivot:
+    - 800
+    - 600
+  - id: beam
+    role: beam
+    pivot:
+    - 800
+    - 600
+  - id: mirrors
+    role: mirrors
+    pivot:
+    - 800
+    - 600
+  - id: chamber
+    role: chamber
+    pivot:
+    - 800
+    - 600
+  - id: target
+    role: target
+    pivot:
+    - 800
+    - 600
+  - id: plume
+    role: plume
+    pivot:
+    - 800
+    - 600
+  - id: substrate
+    role: substrate
+    pivot:
+    - 800
+    - 600
+  actions:
+  - name: pulse
+    duration_s: 2.0
+  - name: align
+    duration_s: 2.0
+  public_tier: core
+  public_reason: Reusable PLD / optical bench instrument.
+- asset_id: phys.atom
+  namespace: phys
+  category: physics
+  tier: B
+  status: approved
+  file: svg/phys.atom.svg
+  view_box: 0 0 1600 1200
+  license: CC0-1.0
+  author: LoomSci
+  caption: Atom with three electron orbits
+  aliases:
+  - atom
+  - electron
+  - nucleus
+  - orbital
+  - quantum
+  tags:
+  - physics
+  - atom
+  - quantum
+  actions:
+  - name: rotate
+    duration_s: 3.0
+  - name: pulse
+    duration_s: 1.0
+  public_tier: core
+  public_reason: General atomic structure and electron motion.
+- asset_id: phys.wave
+  namespace: phys
+  category: physics
+  tier: B
+  status: approved
+  file: svg/phys.wave.svg
+  view_box: 0 0 1600 1200
+  license: CC0-1.0
+  author: LoomSci
+  caption: Wave curve on a scientific grid
+  aliases:
+  - wave
+  - oscillation
+  - signal
+  - spectrum
+  - frequency
+  tags:
+  - physics
+  - wave
+  - signal
+  actions:
+  - name: draw
+    duration_s: 2.0
+  - name: pulse
+    duration_s: 1.0
+  parts:
+  - id: curve_0
+    role: curve
+    pivot:
+    - 800
+    - 720
+  - id: curve_1
+    role: curve
+    pivot:
+    - 800
+    - 720
+  - id: curve_2
+    role: curve
+    pivot:
+    - 800
+    - 720
+  - id: curve_3
+    role: curve
+    pivot:
+    - 800
+    - 720
+  - id: axes
+    role: axes
+    pivot:
+    - 800
+    - 600
+  - id: grid
+    role: grid
+    pivot:
+    - 800
+    - 600
+  - id: nodes
+    role: nodes
+    pivot:
+    - 800
+    - 600
+  public_tier: core
+  public_reason: General measured curve / spectrum.
+- asset_id: phys.orbit
+  namespace: phys
+  category: astronomy
+  tier: B
+  status: approved
+  file: svg/phys.orbit.svg
+  view_box: 0 0 1600 1200
+  license: CC0-1.0
+  author: LoomSci
+  caption: Star with three orbital paths and planets
+  aliases:
+  - orbit
+  - planet
+  - star
+  - hot jupiter
+  - orbital plane
+  tags:
+  - astronomy
+  - orbit
+  - planet
+  actions:
+  - name: rotate
+    duration_s: 4.0
+  - name: pulse
+    duration_s: 1.5
+  public_tier: core
+  public_reason: Astronomy and orbital mechanics.
+- asset_id: phys.lattice
+  namespace: phys
+  category: concept
+  tier: B
+  status: approved
+  file: svg/phys.lattice.svg
+  view_box: 0 0 1600 1200
+  license: CC0-1.0
+  author: LoomSci
+  caption: NaCl-style 3D ionic lattice
+  aliases:
+  - lattice
+  - crystal
+  - ground state
+  - many body
+  tags:
+  - physics
+  - lattice
+  - crystal
+  parts:
+  - id: bonds
+    role: bonds
+    pivot:
+    - 800
+    - 600
+  - id: na
+    role: na
+    pivot:
+    - 800
+    - 600
+  - id: cl
+    role: cl
+    pivot:
+    - 800
+    - 600
+  actions:
+  - name: pulse
+    duration_s: 2.0
+  - name: rotate
+    duration_s: 2.0
+  public_tier: core
+  public_reason: NaCl-style ionic lattice.
+- asset_id: phys.molecule
+  namespace: phys
+  category: concept
+  tier: B
+  status: approved
+  file: svg/phys.molecule.svg
+  view_box: 0 0 1600 1200
+  license: CC0-1.0
+  author: LoomSci
+  caption: Ammonia NH3 pyramidal molecule with lone pair
+  aliases:
+  - molecule
+  - molecular
+  - chemical
+  - bond
+  tags:
+  - physics
+  - molecule
+  - chemistry
+  parts:
+  - id: bonds
+    role: bonds
+    pivot:
+    - 800
+    - 600
+  - id: hydrogens
+    role: hydrogens
+    pivot:
+    - 800
+    - 600
+  - id: nucleus
+    role: nucleus
+    pivot:
+    - 800
+    - 600
+  - id: lone_pair
+    role: lone_pair
+    pivot:
+    - 800
+    - 600
+  - id: orbit
+    role: orbit
+    pivot:
+    - 800
+    - 600
+  actions:
+  - name: rotate
+    duration_s: 2.0
+  - name: pulse
+    duration_s: 2.0
+  public_tier: core
+  public_reason: NH3 pyramidal molecule.
+- asset_id: bio.dna
+  file: svg/bio.dna.svg
+  tier: B
+  status: approved
+  caption: DNA double helix with two backbones, base-pair rungs and highlighted pair
+  parts:
+  - id: rungs
+    role: base-pair rungs
+    pivot:
+    - 800
+    - 600
+  - id: helix_a
+    role: first backbone
+    pivot:
+    - 800
+    - 600
+  - id: helix_b
+    role: second backbone
+    pivot:
+    - 800
+    - 600
+  - id: highlight
+    role: highlighted base pair
+    pivot:
+    - 800
+    - 590
+  - id: beads
+    role: backbone beads
+    pivot:
+    - 800
+    - 600
+  actions:
+  - name: draw
+    duration_s: 2.5
+  - name: reveal
+    duration_s: 2.0
+  - name: rotate
+    duration_s: 3.0
+  aliases:
+  - dna
+  - helix
+  - genome
+  - base pair
+  - genetics
+  public_tier: core
+  public_reason: DNA helix and base-pair mechanism.
+- asset_id: chem.reaction
+  file: svg/chem.reaction.svg
+  tier: B
+  status: approved
+  caption: H2 + Cl2 -> 2 HCl reaction scheme with hydrogen, chlorine and product molecules
+  parts:
+  - id: hydrogen
+    role: hydrogen
+    pivot:
+    - 800
+    - 600
+  - id: chlorine
+    role: chlorine
+    pivot:
+    - 800
+    - 600
+  - id: arrow
+    role: arrow
+    pivot:
+    - 800
+    - 600
+  - id: products
+    role: products
+    pivot:
+    - 800
+    - 600
+  - id: energy
+    role: energy
+    pivot:
+    - 800
+    - 600
+  actions:
+  - name: pulse
+    duration_s: 1.5
+  - name: reveal
+    duration_s: 2.0
+  aliases:
+  - reaction
+  - reactant
+  - product
+  - catalysis
+  - chemistry
+  public_tier: core
+  public_reason: H2 + Cl2 -> 2 HCl reaction scheme.
+- asset_id: cs.graph
+  namespace: cs
+  category: network
+  tier: B
+  status: approved
+  file: svg/cs.graph.svg
+  view_box: 0 0 1600 1200
+  license: CC0-1.0
+  author: LoomSci
+  caption: Graph with nodes, edges and highlighted cycle
+  aliases:
+  - graph
+  - network
+  - cycle
+  - qaoa
+  - max cut
+  tags:
+  - graph
+  - network
+  - algorithm
+  parts:
+  - id: node_0
+    role: node
+    pivot:
+    - 800
+    - 600
+  - id: node_1
+    role: node
+    pivot:
+    - 800
+    - 600
+  - id: node_2
+    role: node
+    pivot:
+    - 800
+    - 600
+  - id: node_3
+    role: node
+    pivot:
+    - 800
+    - 600
+  - id: node_4
+    role: node
+    pivot:
+    - 800
+    - 600
+  - id: node_5
+    role: node
+    pivot:
+    - 800
+    - 600
+  - id: edges
+    role: edge
+    pivot:
+    - 800
+    - 600
+  - id: highlight
+    role: highlight
+    pivot:
+    - 800
+    - 600
+  actions:
+  - name: pulse
+    duration_s: 2.0
+  - name: route
+    duration_s: 2.0
+  public_tier: core
+  public_reason: General graph / ring / MaxCut structure.
+- asset_id: data.chart_frame
+  file: svg/data.chart_frame.svg
+  tier: B
+  status: approved
+  caption: Empty chart frame with grid, axes, ticks and baseline
+  parts:
+  - id: grid
+    role: grid
+    pivot:
+    - 800
+    - 600
+  - id: axes
+    role: axes
+    pivot:
+    - 800
+    - 600
+  - id: ticks
+    role: ticks
+    pivot:
+    - 800
+    - 600
+  - id: baseline
+    role: baseline
+    pivot:
+    - 800
+    - 600
+  actions:
+  - name: reveal
+    duration_s: 1.5
+  aliases:
+  - chart
+  - axes
+  - plot
+  - frame
+  - data
+  public_tier: core
+  public_reason: Empty chart frame for video-layer data binding.

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200">
+  <defs>
+    <linearGradient id="tube" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4fcff"/>
+      <stop offset="0.45" stop-color="#9ccbe0"/>
+      <stop offset="1" stop-color="#315c7a"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe1a0"/>
+      <stop offset="1" stop-color="#9a5d22"/>
+    </linearGradient>
+    <radialGradient id="lens"><stop offset="0" stop-color="#d8ffff"/><stop offset="0.55" stop-color="#69d9e5"/><stop offset="1" stop-color="#0b4d68"/></radialGradient>
+  </defs>
+  <!-- tripod -->
+  <g id="tripod" stroke="url(#metal)" stroke-width="24" stroke-linecap="round">
+    <path d="M800 775L500 1080M800 775L1100 1080M800 775L800 1090"/>
+    <path d="M560 990H1040" stroke-width="18"/>
+  </g>
+  <!-- fork mount -->
+  <g id="mount" fill="#53738b" stroke="#c6e6ff" stroke-width="5">
+    <rect x="690" y="640" width="220" height="110" rx="24"/>
+    <path d="M700 640V570H760V640M840 640V570H900V640" fill="none" stroke="#c6e6ff" stroke-width="18"/>
+    <circle cx="800" cy="690" r="34" fill="#102b40"/>
+  </g>
+  <!-- main refractor tube, horizontal; no rotated distortion -->
+  <g id="tube">
+    <rect x="360" y="500" width="760" height="170" rx="85" fill="url(#tube)" stroke="#e2f8ff" stroke-width="5"/>
+    <rect x="300" y="540" width="100" height="90" rx="24" fill="#294b63" stroke="#9acce5" stroke-width="4"/>
+    <path d="M400 520H1080" stroke="#ffffff" stroke-opacity="0.55" stroke-width="8"/>
+  </g>
+  <!-- objective cell + lens -->
+  <g id="objective">
+    <rect x="1090" y="475" width="150" height="220" rx="44" fill="#163b54" stroke="#d5f6ff" stroke-width="5"/>
+    <ellipse cx="1240" cy="585" rx="58" ry="108" fill="url(#lens)" stroke="#d9ffff" stroke-width="5"/>
+    <ellipse cx="1240" cy="585" rx="24" ry="58" fill="#0b3e58" opacity="0.8"/>
+  </g>
+  <!-- focuser / eyepiece -->
+  <g id="focuser">
+    <rect x="270" y="548" width="46" height="72" rx="12" fill="#0e2b3e" stroke="#8de5ee" stroke-width="4"/>
+    <rect x="220" y="558" width="55" height="52" rx="12" fill="#324f62" stroke="#c5e8f4" stroke-width="3"/>
+  </g>
+  <!-- finder scope -->
+  <g id="finder">
+    <rect x="700" y="430" width="260" height="42" rx="21" fill="#244a62" stroke="#8bd9ef" stroke-width="3"/>
+    <circle cx="970" cy="451" r="22" fill="#0d3448" stroke="#aef4ff" stroke-width="3"/>
+    <path d="M760 472V500M900 472V500" stroke="#8bd9ef" stroke-width="6"/>
+  </g>
+</svg>

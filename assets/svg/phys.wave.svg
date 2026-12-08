@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200">
+  <defs><linearGradient id="wave" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6ca8ff"/><stop offset="0.5" stop-color="#56d6c7"/><stop offset="1" stop-color="#ff608c"/></linearGradient></defs>
+  <g id="grid" stroke="#20364a" stroke-width="2" opacity="0.55">
+    <path d="M250 260V940M350 260V940M450 260V940M550 260V940M650 260V940M750 260V940M850 260V940M950 260V940M1050 260V940M1150 260V940M1250 260V940M1350 260V940"/>
+    <path d="M250 940H1350M250 840H1350M250 740H1350M250 640H1350M250 540H1350M250 440H1350M250 340H1350"/>
+  </g>
+  <g id="axes" stroke="#9fb3c8" stroke-width="4"><path d="M250 940H1350M250 940V260"/></g>
+  <g id="curve_0"><path d="M250 720 C350 420 450 1020 550 720" fill="none" stroke="url(#wave)" stroke-width="8" stroke-linecap="round"/></g>
+  <g id="curve_1"><path d="M550 720 C650 420 750 1020 850 720" fill="none" stroke="url(#wave)" stroke-width="8" stroke-linecap="round"/></g>
+  <g id="curve_2"><path d="M850 720 C950 420 1050 1020 1150 720" fill="none" stroke="url(#wave)" stroke-width="8" stroke-linecap="round"/></g>
+  <g id="curve_3"><path d="M1150 720 C1230 480 1300 500 1350 620" fill="none" stroke="url(#wave)" stroke-width="8" stroke-linecap="round"/></g>
+  <g id="nodes" fill="#ffb22e"><circle cx="450" cy="540" r="8"/><circle cx="750" cy="900" r="8"/><circle cx="1050" cy="540" r="8"/></g>
+</svg>

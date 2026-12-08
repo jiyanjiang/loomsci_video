@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200">
+  <defs><radialGradient id="nuc"><stop offset="0" stop-color="#fff4c4"/><stop offset="0.5" stop-color="#ffb22e"/><stop offset="1" stop-color="#b53d1b"/></radialGradient></defs>
+  <g id="nucleus"><circle cx="800" cy="600" r="46" fill="url(#nuc)"/><circle cx="780" cy="580" r="14" fill="#fff8d8" opacity="0.8"/></g>
+  <g id="orbit_1" fill="none" stroke="#56d6c7" stroke-width="5" opacity="0.8"><ellipse cx="800" cy="600" rx="260" ry="110" transform="rotate(25 800 600)"/></g>
+  <g id="orbit_2" fill="none" stroke="#6ca8ff" stroke-width="5" opacity="0.75"><ellipse cx="800" cy="600" rx="330" ry="135" transform="rotate(-35 800 600)"/></g>
+  <g id="orbit_3" fill="none" stroke="#ff608c" stroke-width="5" opacity="0.7"><ellipse cx="800" cy="600" rx="390" ry="155" transform="rotate(75 800 600)"/></g>
+  <g id="electron"><circle cx="1060" cy="690" r="15" fill="#bafff6"/><circle cx="470" cy="510" r="12" fill="#ffcf7a"/><circle cx="800" cy="240" r="11" fill="#ff8fac"/></g>
+</svg>

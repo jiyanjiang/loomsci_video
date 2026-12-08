@@ -1,0 +1,15 @@
+Metadata-Version: 2.4
+Name: loomsci_video
+Version: 0.1.0
+Summary: LoomSci One Minute Video: arXiv to a ~60s English scientific SVG explainer
+License: Apache-2.0
+Requires-Python: >=3.11
+License-File: LICENSE
+Requires-Dist: Pillow>=10
+Requires-Dist: numpy>=1.26
+Requires-Dist: PyYAML>=6
+Provides-Extra: tts
+Requires-Dist: edge-tts>=6.1; extra == "tts"
+Provides-Extra: dev
+Requires-Dist: pytest>=8; extra == "dev"
+Dynamic: license-file

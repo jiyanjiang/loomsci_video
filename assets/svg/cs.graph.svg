@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200">
+  <defs>
+    <radialGradient id="nodeGlow"><stop offset="0" stop-color="#9ff8ff"/><stop offset="1" stop-color="#278aa8"/></radialGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6ca8ff"/><stop offset="1" stop-color="#56d6c7"/></linearGradient>
+  </defs>
+  <g id="edges" fill="none" stroke="url(#edge)" stroke-width="8" opacity="0.85">
+    <path d="M800 250 L1170 430 L1090 850 L800 1000 L510 850 L430 430 Z"/>
+    <path d="M800 250 L1090 850M1170 430 L510 850M430 430 L800 1000" stroke-opacity="0.45" stroke-width="5"/>
+  </g>
+  <g id="node_0" fill="url(#nodeGlow)" stroke="#d7ffff" stroke-width="4"><circle cx="800" cy="250" r="58"/></g>
+  <g id="node_1" fill="url(#nodeGlow)" stroke="#d7ffff" stroke-width="4"><circle cx="1170" cy="430" r="48"/></g>
+  <g id="node_2" fill="url(#nodeGlow)" stroke="#d7ffff" stroke-width="4"><circle cx="1090" cy="850" r="48"/></g>
+  <g id="node_3" fill="url(#nodeGlow)" stroke="#d7ffff" stroke-width="4"><circle cx="800" cy="1000" r="58"/></g>
+  <g id="node_4" fill="url(#nodeGlow)" stroke="#d7ffff" stroke-width="4"><circle cx="510" cy="850" r="48"/></g>
+  <g id="node_5" fill="url(#nodeGlow)" stroke="#d7ffff" stroke-width="4"><circle cx="430" cy="430" r="48"/></g>
+  <g id="highlight" fill="none" stroke="#ffb22e" stroke-width="10" opacity="0.9">
+    <circle cx="800" cy="250" r="78"/><circle cx="800" cy="1000" r="78"/>
+  </g>
+</svg>

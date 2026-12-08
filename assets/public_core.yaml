@@ -1,0 +1,30 @@
+version: 1
+name: loomsci-video-core
+description: Curated public core pack.
+core:
+- asset_id: tech.quantum_computer
+  why: Hero dilution refrigerator; Tier A 2.5D instrument.
+- asset_id: quantum.circuit
+  why: Standard wire/gate/CNOT/measurement circuit.
+- asset_id: tech.telescope
+  why: Reusable astronomy instrument.
+- asset_id: tech.laser
+  why: Reusable PLD / optical bench instrument.
+- asset_id: phys.atom
+  why: General atomic structure and electron motion.
+- asset_id: phys.wave
+  why: General measured curve / spectrum.
+- asset_id: phys.orbit
+  why: Astronomy and orbital mechanics.
+- asset_id: phys.lattice
+  why: NaCl-style ionic lattice.
+- asset_id: phys.molecule
+  why: NH3 pyramidal molecule.
+- asset_id: bio.dna
+  why: DNA helix and base-pair mechanism.
+- asset_id: chem.reaction
+  why: H2 + Cl2 -> 2 HCl reaction scheme.
+- asset_id: cs.graph
+  why: General graph / ring / MaxCut structure.
+- asset_id: data.chart_frame
+  why: Empty chart frame for video-layer data binding.

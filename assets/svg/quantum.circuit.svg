@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200">
+  <defs>
+    <linearGradient id="gate" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#72f4e6"/><stop offset="1" stop-color="#087b91"/></linearGradient>
+    <linearGradient id="wire" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#42647c"/><stop offset="0.5" stop-color="#9fc4d8"/><stop offset="1" stop-color="#42647c"/></linearGradient>
+  </defs>
+  <g id="wires" stroke="url(#wire)" stroke-width="4">
+    <path d="M250 320H1350M250 460H1350M250 600H1350M250 740H1350"/>
+  </g>
+  <!-- single-qubit gate on wire 0 -->
+  <g id="gate_0" fill="url(#gate)" stroke="#d8fffb" stroke-width="4">
+    <rect x="430" y="270" width="100" height="100" rx="18"/>
+    <path d="M455 320H505M480 295V345" stroke="#052a34" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <!-- controlled-NOT: control wire 1, target wire 2 -->
+  <g id="gate_1" stroke="#d8fffb" stroke-width="4">
+    <path d="M650 460V600" stroke="#9fece5" stroke-width="4"/>
+    <circle cx="650" cy="460" r="18" fill="#9fece5"/>
+    <circle cx="650" cy="600" r="38" fill="url(#gate)"/>
+    <path d="M650 575V625M625 600H675" stroke="#052a34" stroke-width="8"/>
+  </g>
+  <!-- single-qubit gate on wire 2 -->
+  <g id="gate_2" fill="url(#gate)" stroke="#d8fffb" stroke-width="4">
+    <rect x="800" y="550" width="100" height="100" rx="18"/>
+    <path d="M830 600H870M850 580V620" stroke="#052a34" stroke-width="8"/>
+  </g>
+  <!-- controlled-NOT: control wire 2, target wire 3 -->
+  <g id="gate_3" stroke="#d8fffb" stroke-width="4">
+    <path d="M970 600V740" stroke="#9fece5" stroke-width="4"/>
+    <circle cx="970" cy="600" r="18" fill="#9fece5"/>
+    <circle cx="970" cy="740" r="38" fill="url(#gate)"/>
+    <path d="M970 715V765M945 740H995" stroke="#052a34" stroke-width="8"/>
+  </g>
+  <!-- measurement on wire 3 -->
+  <g id="gate_4" fill="url(#gate)" stroke="#d8fffb" stroke-width="4">
+    <rect x="1110" y="690" width="130" height="100" rx="18"/>
+    <path d="M1140 760A35 35 0 0 1 1210 760" fill="none" stroke="#052a34" stroke-width="7"/>
+    <path d="M1175 760L1195 735" stroke="#052a34" stroke-width="7"/>
+  </g>
+  <g id="signal" fill="none" stroke="#ffb22e" stroke-width="5" opacity="0.8">
+    <path d="M250 320H430M530 320H650M650 320H800M900 320H1350" stroke-dasharray="12 12"/>
+  </g>
+</svg>
