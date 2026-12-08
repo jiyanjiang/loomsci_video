@@ -26,7 +26,7 @@ M5.0 60.7s creative E2E, preferred duration, QC pass: done
 M5.1 SVG batch 2: spacecraft, microscope, coil, spring, pendulum, DNA, beaker, tree
 M5.2 docking + spring stretch + 9-shot motion demo, 42.1s QC pass
 M5.3 data-bound chart layer + satellite/synapse/reaction/chart-frame SVG batch
-Asset pack: 24 approved + 5 validated (Tier A review + detail pass pending)
+Public core pack: 13 approved assets; private DB retains the remaining 16 assets
 M5 offline selfcheck + packaging: in progress
 ```
 
