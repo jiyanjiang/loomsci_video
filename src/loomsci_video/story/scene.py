@@ -61,6 +61,7 @@ def compile(story: Story, assets: list[dict]) -> dict:
             "visual_question": shot.visual_question,
             "visual_stat": shot.visual_stat,
             "chart": shot.chart,
+            "annotations": shot.annotations,
         })
     return {
         "version": 1,
@@ -390,6 +391,7 @@ def _merge(story: Story, scene: dict) -> dict:
             "visual_question": src.visual_question,
             "visual_stat": src.visual_stat,
             "chart": src.chart,
+            "annotations": src.annotations,
         })
     return {
         "version": 1,

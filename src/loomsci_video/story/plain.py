@@ -87,6 +87,7 @@ def rewrite(story: Story, *, use_llm: bool = True) -> Story:
                         shot.visual_question = shot.visual_question or src.visual_question
                         shot.visual_stat = shot.visual_stat or src.visual_stat
                         shot.chart = shot.chart or src.chart
+                        shot.annotations = shot.annotations or src.annotations
                 return candidate
         except Exception:
             pass

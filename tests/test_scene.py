@@ -87,6 +87,20 @@ class SceneCompileTest(unittest.TestCase):
         })
         self.assertEqual(story.shots[0].chart["values"], [0.667, 0.758])
 
+    def test_annotations_roundtrip(self):
+        story = from_dict({
+            "title": "Test", "subtitle": "Test", "thesis": "Test", "lang": "en",
+            "hook": {"expected": "a", "observed": "b", "question": "c"},
+            "shots": [
+                {"id": "hook", "narration": "A " * 18, "direction": "x",
+                 "assets": ["phys.wave"],
+                 "annotations": [{"text": "radius $r$", "x": 960, "y": 835,
+                                  "role": "x_label"}]},
+            ],
+        })
+        self.assertEqual(story.shots[0].annotations[0]["role"], "x_label")
+        self.assertEqual(story.to_dict()["shots"][0]["annotations"][0]["text"], "radius $r$")
+
 
 if __name__ == "__main__":
     unittest.main()

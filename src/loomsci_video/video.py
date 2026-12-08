@@ -284,6 +284,46 @@ def _draw_rich(canvas: Image.Image, xy: tuple[int, int], text: str,
     canvas.paste(tile, (int(xy[0]), int(xy[1])), tile)
 
 
+
+def _annotation_overlay(canvas: Image.Image, annotations: list[dict], fade: float) -> None:
+    """Render per-shot labels above the SVG, independent of the asset artwork."""
+    if not annotations:
+        return
+    d = ImageDraw.Draw(canvas, "RGBA")
+    alpha = int(255 * max(0.0, min(1.0, fade)))
+    for item in annotations:
+        if not isinstance(item, dict):
+            continue
+        text = str(item.get("text") or "").strip()
+        if not text:
+            continue
+        role = str(item.get("role") or "")
+        color = str(item.get("color") or "")
+        if not color:
+            color = {"x_label": "#9db4c8", "y_label": "#9db4c8", "unit": "#9db4c8",
+                     "callout": "#ffbe5a"}.get(role, "#d2e1f0")
+        c = tuple(int(color[i:i + 2], 16) for i in (1, 3, 5)) if (
+            len(color) == 7 and color.startswith("#")) else (210, 225, 240)
+        size = max(10, min(80, int(item.get("size") or 26)))
+        tile = _rich_tile(text, size, c)
+        rotate = float(item.get("rotate") or 0)
+        if abs(rotate) > 0.01:
+            tile = tile.rotate(-rotate, expand=True, resample=Image.BICUBIC)
+        if alpha < 255:
+            tile.putalpha(tile.getchannel("A").point(lambda v: int(v * alpha / 255)))
+        x = float(item.get("x", 960))
+        y = float(item.get("y", 540))
+        align = str(item.get("align") or "center").lower()
+        valign = str(item.get("valign") or "middle").lower()
+        x -= tile.width / 2 if align == "center" else (tile.width if align == "right" else 0)
+        y -= tile.height / 2 if valign == "middle" else (tile.height if valign == "bottom" else 0)
+        line_to = item.get("line_to") or []
+        if isinstance(line_to, (list, tuple)) and len(line_to) >= 2:
+            d.line([(float(item.get("line_from", [x, y])[0]), float(item.get("line_from", [x, y])[1])),
+                    (float(line_to[0]), float(line_to[1]))],
+                   fill=(*c, int(alpha * 0.65)), width=2)
+        canvas.paste(tile, (int(x), int(y)), tile)
+
 def _chart_overlay(canvas: Image.Image, chart: dict, fade: float) -> None:
     """Draw a small data-bound chart in the frame; labels live in the video layer."""
     if not isinstance(chart, dict) or not (chart.get("values") or chart.get("series")):
@@ -384,6 +424,7 @@ def frame(scene: dict, index: int, count: int, assets: dict[str, Image.Image],
         place(canvas, assets[aid], (float(center[0]), float(center[1])),
               scale, angle, alpha=opacity)
     _chart_overlay(canvas, shot.get("chart") or {}, fade)
+    _annotation_overlay(canvas, shot.get("annotations") or [], fade)
     d = ImageDraw.Draw(canvas, "RGBA")
     d.text((90, 70), "LOOMSCI", font=font(30), fill=(86, 214, 199, 255))
     d.text((90, 118), story_title[:90], font=font(22), fill=(190, 205, 222, 220))

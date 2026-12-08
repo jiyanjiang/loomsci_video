@@ -33,6 +33,7 @@ Creative direction:
 - Use a `data.*` chart only when that shot answers a measurable visual question. In that case set `visual_function` to evidence, comparison, boundary or anomaly, and write a concrete `visual_question` containing a number, fraction, percentage, ratio or explicit comparison.
 - For structural shots, set `visual_question` to an empty string and use instruments, graphs, lattices, molecules or other structural assets. Do not add a chart just to decorate a mechanism.
 - `visual_stat` is optional: one short, concrete number or comparison that the video layer can set in large type. Use it when a spoken number deserves emphasis; otherwise leave it empty.
+- `annotations` is optional: per-shot axis labels, units, callouts or notes rendered by the video layer, never baked into SVG. Keep them few and specific to this film.
 
 Approved assets:
 {assets}
@@ -44,7 +45,7 @@ Return this JSON shape:
   "thesis": "...",
   "hook": {{"expected": "...", "observed": "...", "question": "..."}},
   "shots": [
-    {{"id": "hook", "narration": "...", "direction": "...", "claim": "...", "assets": ["..."], "beats": ["...", "...", "..."], "visual_function": "anomaly", "visual_question": "", "visual_stat": ""}}
+    {{"id": "hook", "narration": "...", "direction": "...", "claim": "...", "assets": ["..."], "beats": ["...", "...", "..."], "visual_function": "anomaly", "visual_question": "", "visual_stat": "", "annotations": [{{"text": "axis / unit / callout", "x": 960, "y": 835, "role": "x_label", "size": 24}}]}}
   ]
 }}
 

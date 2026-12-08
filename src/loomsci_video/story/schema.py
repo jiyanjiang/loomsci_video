@@ -29,6 +29,7 @@ class Shot:
     visual_question: str = ""
     visual_stat: str = ""
     chart: dict = field(default_factory=dict)
+    annotations: list[dict] = field(default_factory=list)
 
 
 @dataclass
@@ -66,6 +67,7 @@ def from_dict(data: dict) -> Story:
             visual_question=str(item.get("visual_question") or ""),
             visual_stat=str(item.get("visual_stat") or ""),
             chart=dict(item.get("chart") or {}),
+            annotations=[dict(x) for x in (item.get("annotations") or []) if isinstance(x, dict)],
         ))
     return Story(
         title=str(data.get("title") or ""),
