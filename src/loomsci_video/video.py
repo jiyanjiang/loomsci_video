@@ -73,13 +73,8 @@ def _wrap(draw, text: str, f: ImageFont.FreeTypeFont, width: int) -> list[str]:
 
 
 def background() -> Image.Image:
-    img = Image.new("RGBA", (W, H), (7, 11, 18, 255))
-    d = ImageDraw.Draw(img, "RGBA")
-    for x in range(0, W, 96):
-        d.line([(x, 0), (x, H)], fill=(70, 105, 135, 16), width=1)
-    for y in range(0, H, 96):
-        d.line([(0, y), (W, y)], fill=(70, 105, 135, 16), width=1)
-    return img
+    # Clean matte only; no decorative grid behind scientific illustrations.
+    return Image.new("RGBA", (W, H), (7, 11, 18, 255))
 
 
 def load_asset(asset_id: str, root: Path) -> Image.Image:

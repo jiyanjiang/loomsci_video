@@ -36,17 +36,18 @@ def compile(story: Story, assets: list[dict]) -> dict:
         placements = []
         for j, (center, scale) in enumerate(_layout(len(chosen))):
             aid = chosen[j]["asset_id"]
-            angle = (-6.0 if i % 2 == 0 else -4.0) + (12.0 if i % 2 == 0 else 8.0) * (j + 1) / 3
+            # No decorative rotation or drift. If an asset should rotate, the
+            # scientific motion belongs in MOTIONS/parts, not in layout chrome.
             placement = {
                 "asset_id": aid,
                 "file": chosen[j]["file"],
                 "center": [center[0], center[1]],
                 "scale": scale,
-                "angle_start": angle,
-                "angle_end": angle + (5.0 if i % 2 == 0 else -5.0),
+                "angle_start": 0.0,
+                "angle_end": 0.0,
                 "opacity": 1.0,
                 "matrix_start": list(m.identity()),
-                "matrix_end": list(m.translate(0, -18 if i % 2 == 0 else 12)),
+                "matrix_end": list(m.identity()),
             }
             if aid in MOTIONS:
                 placement["motion"] = MOTIONS[aid]
@@ -213,6 +214,8 @@ Keep Tier A instruments large enough to read: use a scale of at least 0.4, prefe
 Use motion that carries the scientific relationship: approach, separate, align,
 orbit, reveal, compress, expand, or transfer. Give each asset a start and end
 value for center, scale, angle (degrees) and opacity. Keep all values finite.
+Do not rotate or drift an asset unless rotation itself explains the science;
+prefer part-level motion and a stable, readable composition.
 
 Return JSON:
 {{
