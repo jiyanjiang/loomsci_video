@@ -1,9 +1,0 @@
-Pillow>=10
-numpy>=1.26
-PyYAML>=6
-
-[dev]
-pytest>=8
-
-[tts]
-edge-tts>=6.1

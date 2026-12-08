@@ -1,2 +1,0 @@
-[console_scripts]
-loomsci_video = loomsci_video.cli:main

@@ -7,3 +7,4 @@ examples/*.png
 examples/*.svg
 .pytest_cache/
 dist/
+*.egg-info/
