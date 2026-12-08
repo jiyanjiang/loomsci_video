@@ -1,6 +1,11 @@
 # GitHub public release plan — loomsci_video
 
-Status: **ready to prepare, not yet published**.
+Status: **published**.
+
+- Repository: https://github.com/jiyanjiang/loomsci_video
+- HEAD: `5dda65f`
+- Public tree: code + tests + docs + 13 core SVG assets
+- Private tree: full 29-asset DB and review artifacts remain local.
 
 ## Recommendation
 
