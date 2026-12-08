@@ -112,7 +112,9 @@ the catalog on the next selection in a long-lived process. Each auto_science
 job is also a fresh subprocess.
 
 One good component is better than a collage. The normal target is 1–2 reusable
-SVG components per video; temporary deterministic diagrams remain the fallback.
+SVG components per video. `static_diagram` enforces a distinct-component budget
+(`LOOMSCI_SVG_COMPONENT_LIMIT`, default 2) so a matching illustration is not
+repeated in every cue; temporary deterministic diagrams remain the fallback.
 
 ## Why this stays maintainable
 
